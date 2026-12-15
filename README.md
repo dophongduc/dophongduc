@@ -1,16 +1,27 @@
-## Hi there 👋
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=dophongduc"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=dophongduc&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-tank?username=dophongduc&mode=dark&v=2026-11-11" width="100%" alt="Do Phong Duc's repositories as an aquarium" />
+</picture></a>
 
-<!--
-**dophongduc/dophongduc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
 
-Here are some ideas to get you started:
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=dophongduc&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-about?username=dophongduc&mode=dark&v=2026-11-11" width="100%" alt="About Do Phong Duc: Frontend or full-stack engineer" />
+</picture>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/dophongduc/Sophia"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=dophongduc&i=0&r=Sophia&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=dophongduc&i=0&r=Sophia&mode=dark&v=2026-11-11" width="49%" alt="Sophia: A private AI chat desktop app with local-first storage, built with Tauri for Windows, Linux, and macOS." /></picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=dophongduc&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-stack?username=dophongduc&mode=dark&v=2026-11-11" width="100%" alt="Languages: HTML, Rust, JavaScript" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-log?username=dophongduc&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-log?username=dophongduc&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+<a href="https://github.com/dophongduc">GitHub</a>
+
+<sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=dophongduc">GitSkins</a></sub>
