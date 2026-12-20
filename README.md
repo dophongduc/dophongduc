@@ -10,11 +10,12 @@
   <img src="https://www.gitskins.com/api/section/aqua-about?username=dophongduc&mode=dark&v=2026-11-11" width="100%" alt="About Do Phong Duc: Frontend or full-stack engineer" />
 </picture>
 
-<a href="https://github.com/dophongduc/Sophia"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=dophongduc&i=0&r=Sophia&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=dophongduc&i=0&r=Sophia&mode=dark&v=2026-11-11" width="49%" alt="Sophia: A private AI chat desktop app with local-first storage, built with Tauri for Windows, Linux, and macOS." /></picture></a>
+<a href="https://github.com/dophongduc/Sophia"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=dophongduc&i=0&r=Sophia&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=dophongduc&i=0&r=Sophia&mode=dark&v=2026-11-11" width="49%" alt="Sophia: A private AI chat desktop app with local-first storage, built with Tauri for Windows, Linux, and macOS." /></picture></a> <a href="https://github.com/dophongduc/phosphor-lan--1-"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=dophongduc&i=1&r=phosphor-lan--1-&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=dophongduc&i=1&r=phosphor-lan--1-&mode=dark&v=2026-11-11" width="49%" alt="phosphor-lan--1-: " /></picture></a>
+<a href="https://github.com/dophongduc/dophongduc"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=dophongduc&i=2&r=dophongduc&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=dophongduc&i=2&r=dophongduc&mode=dark&v=2026-11-11" width="49%" alt="dophongduc: My GitHub profile" /></picture></a>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=dophongduc&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-stack?username=dophongduc&mode=dark&v=2026-11-11" width="100%" alt="Languages: HTML, Rust, JavaScript" />
+  <img src="https://www.gitskins.com/api/section/aqua-stack?username=dophongduc&mode=dark&v=2026-11-11" width="100%" alt="Languages: HTML, TypeScript, CSS, Rust, JavaScript" />
 </picture>
 
 <picture>
