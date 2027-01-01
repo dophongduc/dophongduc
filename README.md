@@ -5,10 +5,6 @@
 
 <sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
-<p align="center">
-  <a href="https://github.com/dophongduc/Beluga"><img src="https://raw.githubusercontent.com/dophongduc/Beluga/main/public/pwa-192x192.png" width="96" alt="Beluga whale companion" /></a>
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=dophongduc&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/pet-about?username=dophongduc&mode=dark&v=2026-11-11" width="100%" alt="About Do Phong Duc: Frontend or full-stack engineer" />
